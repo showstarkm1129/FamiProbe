@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 画面は Compose の MaterialTheme で描くので、ここは起動直後の下地だけ -->
+    <style name="Theme.FamiProbe" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
